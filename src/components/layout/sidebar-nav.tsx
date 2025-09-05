@@ -8,6 +8,7 @@ import {
   LayoutDashboard,
   Signal,
   Siren,
+  Video,
 } from "lucide-react";
 
 import { cn } from "@/lib/utils";
@@ -42,6 +43,11 @@ const navItems = [
     href: "/reports",
     label: "Reports",
     icon: FileText,
+  },
+  {
+    href: "/live-camera-feed",
+    label: "Live Feed",
+    icon: Video,
   },
 ];
 
